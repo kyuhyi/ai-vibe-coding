@@ -4,6 +4,7 @@ import { SplineScene } from "@/components/ui/splite";
 import { Card } from "@/components/ui/card"
 import { Spotlight } from "@/components/ui/spotlight"
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 export function Hero3D() {
   const scrollToForm = () => {
@@ -12,7 +13,28 @@ export function Hero3D() {
   };
 
   return (
-    <section className="min-h-screen flex items-center justify-center px-4 py-20">
+    <section className="min-h-screen relative">
+      {/* Header Navigation */}
+      <header className="absolute top-0 left-0 right-0 z-20 px-4 py-6">
+        <nav className="max-w-7xl mx-auto flex justify-between items-center">
+          <div className="text-xl font-bold text-white">
+            AI 바이브코딩
+          </div>
+          <div className="flex items-center space-x-4">
+            <Link href="/hero-demo">
+              <Button
+                variant="outline"
+                className="bg-white/10 border-white/20 text-white hover:bg-white/20 backdrop-blur-sm"
+              >
+                ⚡ Hero Demo
+              </Button>
+            </Link>
+          </div>
+        </nav>
+      </header>
+
+      {/* Main Hero Content */}
+      <div className="min-h-screen flex items-center justify-center px-4 py-20">
       <Card className="w-full max-w-7xl h-[600px] bg-black/[0.96] relative overflow-hidden">
         <Spotlight
           className="-top-40 left-0 md:left-60 md:-top-20"
@@ -75,6 +97,7 @@ export function Hero3D() {
           </div>
         </div>
       </Card>
+      </div>
     </section>
   )
 }
