@@ -479,22 +479,22 @@ export const HeroSection: React.FC = () => {
             variants={itemVariants}
             className="text-5xl md:text-7xl font-light mb-2"
           >
-            Hero Odyssey
+            똥손도 할 수 있는
           </motion.h1>
 
           <motion.h2
             variants={itemVariants}
             className="text-3xl md:text-5xl pb-3 font-light bg-gradient-to-r from-gray-100 via-gray-200 to-gray-300 bg-clip-text text-transparent"
           >
-            Lighting Up The Future
+            고급스런 디자인
           </motion.h2>
 
           {/* Description */}
           <motion.p
             variants={itemVariants}
-            className="text-gray-400 mb-9 max-w-2xl"
+            className="text-gray-400 mb-9 max-w-2xl text-xl"
           >
-            Lightning animation is 100% code generated, so fill free to customize it to your liking.
+            여러분도 지금 당장 하실 수 있습니다.
           </motion.p>
 
 
