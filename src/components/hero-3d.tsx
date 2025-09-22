@@ -20,7 +20,7 @@ export function Hero3D() {
         <nav className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center">
             <Image
-              src="/ai-vibe-coding-og.png"
+              src="/bsd-white.png"
               alt="BSD Logo"
               width={120}
               height={40}
