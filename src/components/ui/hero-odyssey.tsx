@@ -477,14 +477,14 @@ export const HeroSection: React.FC = () => {
 
           <motion.h1
             variants={itemVariants}
-            className="text-5xl md:text-7xl font-light mb-2"
+            className="text-5xl md:text-7xl font-light mb-2 font-noto-kr"
           >
             똥손도 할 수 있는
           </motion.h1>
 
           <motion.h2
             variants={itemVariants}
-            className="text-3xl md:text-5xl pb-3 font-light bg-gradient-to-r from-gray-100 via-gray-200 to-gray-300 bg-clip-text text-transparent"
+            className="text-3xl md:text-5xl pb-3 font-light bg-gradient-to-r from-gray-100 via-gray-200 to-gray-300 bg-clip-text text-transparent font-noto-kr"
           >
             고급스런 디자인
           </motion.h2>
@@ -492,7 +492,7 @@ export const HeroSection: React.FC = () => {
           {/* Description */}
           <motion.p
             variants={itemVariants}
-            className="text-gray-400 mb-9 max-w-2xl text-xl"
+            className="text-gray-400 mb-9 max-w-2xl text-xl font-noto-kr"
           >
             여러분도 지금 당장 하실 수 있습니다.
           </motion.p>

@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Noto_Sans_KR } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+});
+
+const notoSansKR = Noto_Sans_KR({
+  subsets: ["latin"],
+  variable: "--font-noto-sans-kr",
 });
 
 const siteUrl = "https://ai-five11.vercel.app"; // ← 배포 도메인으로 교체
@@ -77,7 +82,7 @@ export default function RootLayout({
   return (
     <html lang="ko" className="dark">
       {/* viewport는 App Router에서는 자동 처리됨 */}
-      <body className={`${inter.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${notoSansKR.variable} font-sans antialiased`}>
         {children}
       </body>
     </html>
