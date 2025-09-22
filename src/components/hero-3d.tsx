@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card"
 import { Spotlight } from "@/components/ui/spotlight"
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import Image from "next/image";
 
 export function Hero3D() {
   const scrollToForm = () => {
@@ -17,8 +18,14 @@ export function Hero3D() {
       {/* Header Navigation */}
       <header className="absolute top-0 left-0 right-0 z-20 px-4 py-6">
         <nav className="max-w-7xl mx-auto flex justify-between items-center">
-          <div className="text-xl font-bold text-white">
-            AI 바이브코딩
+          <div className="flex items-center">
+            <Image
+              src="/ai-vibe-coding-og.png"
+              alt="BSD Logo"
+              width={120}
+              height={40}
+              className="h-10 w-auto"
+            />
           </div>
           <div className="flex items-center space-x-4">
             <Link href="/hero-demo">
